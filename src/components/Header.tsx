@@ -17,6 +17,7 @@ const Header: React.FC = () => {
     { href: '#services', label: 'Services' },
     { href: '#why-us', label: 'Why Us' },
     { href: '#about', label: 'About' },
+    { href: '#blog', label: 'Blog' },
     { href: '#contact', label: 'Contact' },
   ];
 

@@ -7,17 +7,20 @@ const servicesData = [
   {
     icon: <UsersIcon className="w-8 h-8" />,
     title: 'Dedicated Development Teams',
-    description: 'We provide a complete, self-managed team with a project manager, developers, and QA engineers who work exclusively on your project.'
+    description: 'We provide a complete, self-managed team with a project manager, developers, and QA engineers who work exclusively on your project.',
+    tag: 'Most Popular'
   },
   {
     icon: <UserPlusIcon className="w-8 h-8" />,
     title: 'Staff Augmentation',
-    description: 'Seamlessly integrate our pre-vetted, skilled developers into your existing team to fill talent gaps and enhance your in-house capabilities.'
+    description: 'Seamlessly integrate our pre-vetted, skilled developers into your existing team to fill talent gaps and enhance your in-house capabilities.',
+    tag: 'Flexible'
   },
   {
     icon: <ClipboardCheckIcon className="w-8 h-8" />,
     title: 'Project-Based Solutions',
-    description: 'Have a well-defined project? We take full responsibility for the end-to-end development, delivering on-time and on-budget results.'
+    description: 'Have a well-defined project? We take full responsibility for the end-to-end development, delivering on-time and on-budget results.',
+    tag: 'Fixed Scope'
   }
 ];
 
@@ -36,7 +39,7 @@ const Services: React.FC = () => {
         </motion.div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
           {servicesData.map((service, index) => (
-            <ServiceCard key={index} icon={service.icon} title={service.title} description={service.description} />
+            <ServiceCard key={index} icon={service.icon} title={service.title} description={service.description} tag={service.tag} />
           ))}
         </div>
       </div>
