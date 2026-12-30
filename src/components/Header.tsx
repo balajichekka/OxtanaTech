@@ -37,12 +37,12 @@ const Header: React.FC<HeaderProps> = ({ isHomePage = true }) => {
         <a
           href={isHomePage ? '#' : '/'}
           onClick={(e) => handleNavClick(e, '#')}
-          aria-label="Oxtana Tech Home"
+          aria-label="Oxtana Technologies Home"
           className="flex items-center space-x-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg"
         >
           <img
             src="/assets/oxtana-logo-blue.png"
-            alt="Oxtana Tech"
+            alt="Oxtana Technologies"
             width={150}
             height={54}
             className="h-10 w-auto group-hover:scale-105 transition-transform duration-300"

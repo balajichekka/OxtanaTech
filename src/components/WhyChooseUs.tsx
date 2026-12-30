@@ -69,7 +69,7 @@ const WhyChooseUs: React.FC = () => {
                       transition={{ duration: 0.8 }}
                       className="lg:w-1/2"
                     >
-                        <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-8 tracking-tight">The Oxtana Tech Advantage</h2>
+                        <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-8 tracking-tight">The Oxtana Technologies Advantage</h2>
                         <p className="text-xl text-slate-600 mb-10 leading-relaxed">
                             We go beyond traditional staffing. We build dedicated, long-term partnerships to fuel your growth and success.
                         </p>

@@ -13,10 +13,10 @@ const Footer: React.FC<FooterProps> = ({ isHomePage = true }) => {
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 pb-10 border-b border-slate-800">
           <div className="md:col-span-2">
-            <a href="/" aria-label="Oxtana Tech Home" className="inline-block mb-4">
+            <a href="/" aria-label="Oxtana Technologies Home" className="inline-block mb-4">
               <img
                 src="/assets/oxtana-logo-light.png"
-                alt="Oxtana Tech"
+                alt="Oxtana Technologies"
                 width={150}
                 height={54}
                 className="h-9 w-auto opacity-95"
@@ -97,7 +97,7 @@ const Footer: React.FC<FooterProps> = ({ isHomePage = true }) => {
 
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-slate-400 text-sm">
-            &copy; {new Date().getFullYear()} Oxtana Tech. All rights reserved.
+            &copy; {new Date().getFullYear()} Oxtana Technologies. All rights reserved.
           </p>
           <div className="flex items-center space-x-6">
             <a

@@ -1,6 +1,6 @@
-# Oxtana Tech Website
+# Oxtana Technologies Website
 
-Static marketing and product site for **Oxtana Tech** (`https://www.oxtanatech.com`), built with Vite, React, TypeScript, and Tailwind CSS v4. Deployed via Netlify from `main`.
+Static marketing and product site for **Oxtana Technologies** (`https://www.oxtanatech.com`), built with Vite, React, TypeScript, and Tailwind CSS v4. Deployed via Netlify from `main`.
 
 ## Pages
 

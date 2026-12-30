@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const testimonials = [
   {
-    quote: "Oxtana Tech has been a reliable partner, helping us scale our development capacity while maintaining the high standards required for our US financial platform.",
+    quote: "Oxtana Technologies has been a reliable partner, helping us scale our development capacity while maintaining the high standards required for our US financial platform.",
     author: "Engineering Lead",
     company: "US Financial Services Firm",
     location: "New York"

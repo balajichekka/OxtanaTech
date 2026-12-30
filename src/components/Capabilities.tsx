@@ -9,7 +9,7 @@ const techStacks = [
   },
   {
     category: "QA & Automation",
-    items: ["Selenium", "Cypress", "Appium", "Performance Testing"]
+    items: ["Playwright", "TypeScript", "Python", "Selenium", "Cypress", "Appium", "Performance Testing"]
   },
   {
     category: "Data & Analytics",
