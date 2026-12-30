@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircleIcon } from './icons/Icons';
+import { CheckCircleIcon, CheckDoubleIcon } from './icons/Icons';
 
 const benefits = [
     {
@@ -36,8 +36,11 @@ const WhyChooseUs: React.FC = () => {
                          <div className="absolute -top-10 -left-10 w-40 h-40 bg-primary/5 rounded-full blur-3xl -z-10"></div>
                          <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl -z-10"></div>
                          <img 
-                            src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop" 
+                            src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200&auto=format&fit=crop" 
                             alt="Modern office collaboration"
+                            loading="lazy"
+                            decoding="async"
+                            referrerPolicy="no-referrer"
                             className="rounded-3xl shadow-2xl object-cover w-full aspect-square lg:aspect-auto lg:h-[600px]"
                          />
                          
@@ -49,12 +52,12 @@ const WhyChooseUs: React.FC = () => {
                            className="absolute -top-6 -right-6 bg-white p-5 rounded-2xl shadow-xl border border-slate-100 hidden md:block"
                          >
                            <div className="flex items-center gap-4">
-                             <div className="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600">
-                               <i className="fas fa-check-double"></i>
+                             <div className="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-700">
+                               <CheckDoubleIcon className="w-5 h-5" aria-hidden="true" />
                              </div>
                              <div>
                                <p className="text-xl font-bold text-slate-900">98%</p>
-                               <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Project Success</p>
+                               <p className="text-[10px] text-slate-600 font-bold uppercase tracking-wider">Project Success</p>
                              </div>
                            </div>
                          </motion.div>

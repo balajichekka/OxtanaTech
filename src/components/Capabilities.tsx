@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { BoltIcon, CurrencyDollarIcon } from './icons/Icons';
 
 const techStacks = [
   {
@@ -39,20 +40,20 @@ const Capabilities: React.FC = () => {
             <div className="space-y-6">
               <div className="flex items-start gap-4">
                 <div className="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center text-primary shrink-0">
-                  <i className="fas fa-bolt"></i>
+                  <BoltIcon className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>
                   <h4 className="font-bold text-slate-900">Rapid Deployment</h4>
-                  <p className="text-slate-500 text-sm">Onboard specialized talent in as little as 2 weeks.</p>
+                  <p className="text-slate-600 text-sm">Onboard specialized talent in as little as 2 weeks.</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
                 <div className="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center text-primary shrink-0">
-                  <i className="fas fa-hand-holding-usd"></i>
+                  <CurrencyDollarIcon className="w-5 h-5" aria-hidden="true" />
                 </div>
                 <div>
                   <h4 className="font-bold text-slate-900">Flexible Pricing</h4>
-                  <p className="text-slate-500 text-sm">Monthly retainers, Time & Materials, or Fixed-Price models.</p>
+                  <p className="text-slate-600 text-sm">Monthly retainers, Time &amp; Materials, or Fixed-Price models.</p>
                 </div>
               </div>
             </div>

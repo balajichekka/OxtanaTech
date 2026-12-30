@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Oxtana Tech Website
 
-# Run and deploy your AI Studio app
+Static marketing and product site for **Oxtana Tech** (`https://www.oxtanatech.com`), built with Vite, React, TypeScript, and Tailwind CSS v4. Deployed via Netlify from `main`.
 
-This contains everything you need to run your app locally.
+## Pages
 
-View your app in AI Studio: https://ai.studio/apps/e3328b81-7f03-435b-8bae-061da152cb61
+- `/` — Main company website (`index.html`, `src/App.tsx`)
+- `/access-check/` — Product page for the **Oxtana Access Check** Chrome extension (`access-check/index.html`, `src/pages/AccessCheckPage.tsx`)
+- `/access-check/privacy/` — Privacy policy for Oxtana Access Check (`public/access-check/privacy/index.html`)
 
-## Run Locally
+To add more software products, append entries to `src/data/products.ts` and add a matching HTML entry point in `vite.config.ts` if the product needs its own dedicated page.
 
-**Prerequisites:**  Node.js
+## Local Development
 
+**Prerequisites:** Node.js 20+
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm ci
+npm run dev
+```
+
+## Build & Typecheck
+
+```bash
+npm run lint   # tsc --noEmit
+npm run build  # outputs static site to dist/
+npm run preview
+```
